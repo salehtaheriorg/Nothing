@@ -1,7 +1,14 @@
 # Bug Bounty Multi-Agent System (Overseer/Hunter)
-<img width="1365" height="727" src="https://github.com/user-attachments/assets/e18b7aa3-6b62-409f-a4a2-94dbc7cf8e72" />
+<img width="1365" height="678" alt="bug2" src="https://github.com/user-attachments/assets/3a1227db-e016-4215-8d30-9db429b2c561" />
+<img width="1359" height="686" alt="bugbounty-agent" src="https://github.com/user-attachments/assets/ab2dab92-c733-432f-9ddf-ba9af3ec960e" />
+<img width="1123" height="644" alt="gemini-in-bug" src="https://github.com/user-attachments/assets/4b2a65df-4cb4-4bad-a965-79abb568242e" />
+<img width="1365" height="684" alt="startScanPage" src="https://github.com/user-attachments/assets/b1068007-f891-4e41-b60f-bd91b4717cbd" />
+<img width="1365" height="727" alt="Screenshot from 2026-10-31 18-05-44" src="https://github.com/user-attachments/assets/0cc6c7b8-927b-4418-b7e9-29d7bd8d0fb7" />
 
+لطفا فقط یکی از دو نسخه پروژه (انگلیسی یا فارسی) را دانلود کنید، وارد پوشه زبان خود شده و سپس دانلود کنید.
 از این لینک میتوانید راهنمای راه اندازی صفر تا صد و معرفی پروژه را نیز ببینید (برای راه اندازی توصیه میشود):
+Please download only one of the two project versions (English or Persian), enter your language folder, and then download it.
+You can also view the complete setup guide and project introduction from this link (recommended for setup):
 <a href="https://salehtaheriorg.github.io/Nothing" target="_blank" rel="noopener noreferrer">salehtaheriorg.github.io/Nothing</a>
 
 <p align="center">
