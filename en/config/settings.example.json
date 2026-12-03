@@ -1,0 +1,7 @@
+{
+  "requests_per_second": 5,
+  "http_timeout_seconds": 10,
+  "ssrf_oob_domain": "",
+  "template_forge_auto_execute": false,
+  "notes": "Set requests_per_second according to your bug bounty program's policy. If the program doesn't state a specific cap, this default value (5) is a conservative and safe choice. ssrf_oob_domain is optional: an Out-of-Band domain from a service like interactsh.sh or any other Collaborator that you control -- without it, SSRFHunter can only detect non-blind SSRF (where the content is reflected). template_forge_auto_execute defaults to false (recommended): TemplateForgeHunter generates, validates and saves custom Nuclei templates but does not execute them; only by explicitly setting this to true are the generated templates actually run against the target with nuclei."
+}

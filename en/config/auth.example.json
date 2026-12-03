@@ -1,0 +1,16 @@
+{
+  "_readme": "This file holds the session cookies/tokens of your own test accounts, not another person's account. IDORHunter uses these to check whether one account can access another account's resources. session_b is optional - if you only have one test account, leave it empty and only an authenticated-vs-unauthenticated test is performed.",
+
+  "session_a": {
+    "cookie": "PHPSESSID=xxxxxxxx; other_cookie=yyyy",
+    "headers": {
+      "Authorization": ""
+    }
+  },
+  "session_b": {
+    "cookie": "",
+    "headers": {
+      "Authorization": ""
+    }
+  }
+}

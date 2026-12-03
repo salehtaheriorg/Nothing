@@ -1,0 +1,12 @@
+{
+  "program_name": "example-program",
+  "in_scope": [
+    "example.com",
+    "*.example.com"
+  ],
+  "out_of_scope": [
+    "blog.example.com",
+    "status.example.com"
+  ],
+  "notes": "Copy this file to scope.json and fill it in with the real scope from the program's official page (HackerOne/Bugcrowd/YesWeHack). Anything not listed here is never touched by any Hunter — this restriction is enforced in the code, not in the prompt."
+}

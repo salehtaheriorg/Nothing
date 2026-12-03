@@ -1,0 +1,4 @@
+{
+  "_readme": "Fill in this file from the web dashboard (API Keys section), or copy it manually to api_keys.json. If you don't fill in this file, the system uses the GEMINI_API_KEY environment variable.",
+  "gemini_api_key": ""
+}
