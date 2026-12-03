@@ -8,8 +8,8 @@
 </br>
 <p>از این لینک میتوانید راهنمای راه اندازی صفر تا صد و معرفی پروژه را نیز ببینید (برای راه اندازی توصیه میشود):
 </p>
-</br>
 <a href="https://salehtaheriorg.github.io/Nothing" target="_blank" rel="noopener noreferrer">salehtaheriorg.github.io/Nothing</a>
+</br>
 </br>
 <p>You can also view the complete setup guide and project introduction from this link (recommended for setup):</p>
 <a href="https://salehtaheriorg.github.io/Nothing" target="_blank" rel="noopener noreferrer">salehtaheriorg.github.io/Nothing</a>
