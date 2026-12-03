@@ -44,6 +44,9 @@ bug bounty **مجاز**، به‌همراه یه داشبورد مدیریتی �
 ### نصب سریع
 
 ```bash
+sudo apt install git
+git clone https://github.com/salehtaheriorg/Nothing.git
+cd Nothing/en                 #//if you want Persian GUI: cd Nothing/fa
 pip install -r requirements.txt
 playwright install chromium   # اختیاری، برای تأیید واقعی XSS
 
@@ -191,6 +194,9 @@ can change silently). If you want to switch models later, just set
 ### Quick install
 
 ```bash
+sudo apt install git
+git clone https://github.com/salehtaheriorg/Nothing.git
+cd Nothing/en                 #// if you want Persian GUI: cd Nothing/fa
 pip install -r requirements.txt
 playwright install chromium   # optional, for real XSS confirmation
 
