@@ -4,18 +4,19 @@
 <img width="1123" height="644" alt="gemini-in-bug" src="https://github.com/user-attachments/assets/4b2a65df-4cb4-4bad-a965-79abb568242e" />
 <img width="1365" height="684" alt="startScanPage" src="https://github.com/user-attachments/assets/b1068007-f891-4e41-b60f-bd91b4717cbd" />
 <img width="1365" height="727" alt="Screenshot from 2026-10-31 18-05-44" src="https://github.com/user-attachments/assets/0cc6c7b8-927b-4418-b7e9-29d7bd8d0fb7" />
-
+<p align="center">
 لطفا فقط یکی از دو نسخه پروژه (انگلیسی یا فارسی) را دانلود کنید، وارد پوشه زبان خود شده و سپس دانلود کنید.
 </br>
 از این لینک میتوانید راهنمای راه اندازی صفر تا صد و معرفی پروژه را نیز ببینید (برای راه اندازی توصیه میشود):
 </br>
 <a href="https://salehtaheriorg.github.io/Nothing" target="_blank" rel="noopener noreferrer">salehtaheriorg.github.io/Nothing</a>
 </br>
-Please download only one of the two project versions (English or Persian), enter your language folder, and then download it.
+<p>Please download only one of the two project versions (English or Persian), enter your language folder, and then download it.</p>
 </br>
-You can also view the complete setup guide and project introduction from this link (recommended for setup):
+<p>You can also view the complete setup guide and project introduction from this link (recommended for setup):</p>
 </br>
 <a href="https://salehtaheriorg.github.io/Nothing" target="_blank" rel="noopener noreferrer">salehtaheriorg.github.io/Nothing</a>
+</p>
 
 <p align="center">
   <b>🌐 Language / زبان</b><br>
