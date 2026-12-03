@@ -6,7 +6,7 @@
 <img width="1365" height="727" alt="Screenshot from 2026-10-31 18-05-44" src="https://github.com/user-attachments/assets/0cc6c7b8-927b-4418-b7e9-29d7bd8d0fb7" />
 <p align="center">
 </br>
-# ⚠️
+⚠️⚠️⚠️
 </br>
 
 <p>از این لینک میتوانید راهنمای راه اندازی صفر تا صد و معرفی پروژه را نیز ببینید (برای راه اندازی توصیه میشود):
@@ -17,7 +17,7 @@
 <p>You can also view the complete setup guide and project introduction from this link (recommended for setup):</p>
 <a href="https://salehtaheriorg.github.io/Nothing" target="_blank" rel="noopener noreferrer">salehtaheriorg.github.io/Nothing</a>
 </br>
-# ⚠️
+<p align="center">⚠️⚠️⚠️</p>
 </br>
 
 </p>
